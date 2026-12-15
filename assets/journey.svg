@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="215" viewBox="0 0 840 215" role="img" aria-label="Journey">
+<title>Journey</title>
+<style>
+  .bg { fill: #FBFAF7; stroke: #E8E5DD; }
+  .ink { fill: #17171C; }
+  .muted { fill: #6E6E78; }
+  .faint { fill: #A3A3AC; }
+  .line { stroke: #E8E5DD; }
+  .chip { fill: #F1EFE9; }
+  .chiptx { fill: #3F3F48; }
+  text { font-family: Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Noto Sans CJK KR', 'Malgun Gothic', sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+  }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #16171B; stroke: #2B2C33; }
+    .ink { fill: #F3F2EE; }
+    .muted { fill: #A0A0AA; }
+    .faint { fill: #6B6B75; }
+    .line { stroke: #2B2C33; }
+    .chip { fill: #23242A; }
+    .chiptx { fill: #D4D4DA; }
+  }
+
+  .track { stroke-dasharray: 720; stroke-dashoffset: 720; animation: draw 2.2s ease-out forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  .pt { opacity: 0; animation: pop .45s ease-out forwards; }
+  @keyframes pop { from { opacity: 0; transform: scale(.6);} to { opacity: 1; transform: none; } }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-out infinite; }
+  @keyframes pulse { 0% { transform: scale(1); opacity: .5; } 100% { transform: scale(2.6); opacity: 0; } }
+</style>
+<rect class="bg" x="0.5" y="0.5" width="839" height="214" rx="18"/><line class="line" x1="60" x2="780" y1="108" y2="108" stroke-width="2"/><line class="track" x1="60" x2="780" y1="108" y2="108" stroke="#3B6EF5" stroke-width="2"/><g class="pt" style="animation-delay:0.00s; transform-origin:60.0px 108px"><circle cx="60.0" cy="108" r="6" fill="#9A9AA5"/><circle class="bg" cx="60.0" cy="108" r="2.5" style="stroke:none"/><line x1="60.0" x2="60.0" y1="100" y2="92" stroke="#9A9AA5" stroke-width="1.5"/><text class="faint mono" x="60.0" y="50" font-size="11" text-anchor="middle">2021.03</text><text class="ink" x="60.0" y="68" font-size="13.5" font-weight="700" text-anchor="middle">영남대학교</text><text class="muted" x="60.0" y="85" font-size="11.5" text-anchor="middle">컴퓨터공학과 입학</text></g><g class="pt" style="animation-delay:0.37s; transform-origin:180.0px 108px"><circle cx="180.0" cy="108" r="6" fill="#8B5CF6"/><circle class="bg" cx="180.0" cy="108" r="2.5" style="stroke:none"/><line x1="180.0" x2="180.0" y1="116" y2="124" stroke="#8B5CF6" stroke-width="1.5"/><text class="faint mono" x="180.0" y="144" font-size="11" text-anchor="middle">2023.02</text><text class="ink" x="180.0" y="162" font-size="13.5" font-weight="700" text-anchor="middle">멋쟁이사자처럼</text><text class="muted" x="180.0" y="179" font-size="11.5" text-anchor="middle">FE 운영진 · 홍보부</text></g><g class="pt" style="animation-delay:0.73s; transform-origin:300.0px 108px"><circle cx="300.0" cy="108" r="6" fill="#9A9AA5"/><circle class="bg" cx="300.0" cy="108" r="2.5" style="stroke:none"/><line x1="300.0" x2="300.0" y1="100" y2="92" stroke="#9A9AA5" stroke-width="1.5"/><text class="faint mono" x="300.0" y="50" font-size="11" text-anchor="middle">2026.02</text><text class="ink" x="300.0" y="68" font-size="13.5" font-weight="700" text-anchor="middle">영남대학교</text><text class="muted" x="300.0" y="85" font-size="11.5" text-anchor="middle">졸업</text></g><g class="pt" style="animation-delay:1.10s; transform-origin:420.0px 108px"><circle cx="420.0" cy="108" r="6" fill="#3B6EF5"/><circle class="bg" cx="420.0" cy="108" r="2.5" style="stroke:none"/><line x1="420.0" x2="420.0" y1="116" y2="124" stroke="#3B6EF5" stroke-width="1.5"/><text class="faint mono" x="420.0" y="144" font-size="11" text-anchor="middle">2026.05</text><text class="ink" x="420.0" y="162" font-size="13.5" font-weight="700" text-anchor="middle">카카오테크</text><text class="muted" x="420.0" y="179" font-size="11.5" text-anchor="middle">부트캠프 풀스택</text></g><g class="pt" style="animation-delay:1.47s; transform-origin:540.0px 108px"><circle cx="540.0" cy="108" r="6" fill="#12A27A"/><circle class="bg" cx="540.0" cy="108" r="2.5" style="stroke:none"/><line x1="540.0" x2="540.0" y1="100" y2="92" stroke="#12A27A" stroke-width="1.5"/><text class="faint mono" x="540.0" y="50" font-size="11" text-anchor="middle">2026.07</text><text class="ink" x="540.0" y="68" font-size="13.5" font-weight="700" text-anchor="middle">마라보자</text><text class="muted" x="540.0" y="85" font-size="11.5" text-anchor="middle">개인 · FE/BE/INFRA</text></g><g class="pt" style="animation-delay:1.83s; transform-origin:660.0px 108px"><circle cx="660.0" cy="108" r="6" fill="#3B6EF5"/><circle class="bg" cx="660.0" cy="108" r="2.5" style="stroke:none"/><line x1="660.0" x2="660.0" y1="116" y2="124" stroke="#3B6EF5" stroke-width="1.5"/><text class="faint mono" x="660.0" y="144" font-size="11" text-anchor="middle">2026.08</text><text class="ink" x="660.0" y="162" font-size="13.5" font-weight="700" text-anchor="middle">NeedU</text><text class="muted" x="660.0" y="179" font-size="11.5" text-anchor="middle">팀 · FE 담당</text></g><g class="pt" style="animation-delay:2.20s; transform-origin:780.0px 108px"><circle class="pulse" cx="780.0" cy="108" r="6" fill="#E0900B"/><circle cx="780.0" cy="108" r="6" fill="#E0900B"/><circle class="bg" cx="780.0" cy="108" r="2.5" style="stroke:none"/><line x1="780.0" x2="780.0" y1="100" y2="92" stroke="#E0900B" stroke-width="1.5"/><text class="faint mono" x="780.0" y="50" font-size="11" text-anchor="middle">2026.11</text><text class="ink" x="780.0" y="68" font-size="13.5" font-weight="700" text-anchor="middle">부트캠프</text><text class="muted" x="780.0" y="85" font-size="11.5" text-anchor="middle">수료</text></g>
+</svg>

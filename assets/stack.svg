@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="210" viewBox="0 0 840 210" role="img" aria-label="Tech Stack">
+<title>Tech Stack</title>
+<style>
+  .bg { fill: #FBFAF7; stroke: #E8E5DD; }
+  .ink { fill: #17171C; }
+  .muted { fill: #6E6E78; }
+  .faint { fill: #A3A3AC; }
+  .line { stroke: #E8E5DD; }
+  .chip { fill: #F1EFE9; }
+  .chiptx { fill: #3F3F48; }
+  text { font-family: Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Noto Sans CJK KR', 'Malgun Gothic', sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+  }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #16171B; stroke: #2B2C33; }
+    .ink { fill: #F3F2EE; }
+    .muted { fill: #A0A0AA; }
+    .faint { fill: #6B6B75; }
+    .line { stroke: #2B2C33; }
+    .chip { fill: #23242A; }
+    .chiptx { fill: #D4D4DA; }
+  }
+
+  .g { opacity: 0; animation: gin .6s ease-out forwards; }
+  @keyframes gin { from { opacity: 0; transform: translateY(6px);} to { opacity: 1; transform: none; } }
+</style>
+<rect class="bg" x="0.5" y="0.5" width="839" height="209" rx="18"/><g class="g" style="animation-delay:0.0s"><rect x="36" y="32" width="4" height="20" rx="2" fill="#3B6EF5"/><text class="ink" x="50" y="47" font-size="13.5" font-weight="700">주력</text><rect class="chip" x="146" y="30" width="54" height="24" rx="6"/><text class="chiptx" x="172.8" y="46" font-size="12" text-anchor="middle">React</text><rect class="chip" x="208" y="30" width="64" height="24" rx="6"/><text class="chiptx" x="239.6" y="46" font-size="12" text-anchor="middle">Next.js</text><rect class="chip" x="280" y="30" width="87" height="24" rx="6"/><text class="chiptx" x="323.1" y="46" font-size="12" text-anchor="middle">TypeScript</text><rect class="chip" x="375" y="30" width="115" height="24" rx="6"/><text class="chiptx" x="432.0" y="46" font-size="12" text-anchor="middle">React Hook Form</text><rect class="chip" x="497" y="30" width="67" height="24" rx="6"/><text class="chiptx" x="530.6" y="46" font-size="12" text-anchor="middle">Zustand</text><rect class="chip" x="572" y="30" width="111" height="24" rx="6"/><text class="chiptx" x="627.4" y="46" font-size="12" text-anchor="middle">TanStack Query</text></g><g class="g" style="animation-delay:0.15s"><rect x="36" y="74" width="4" height="20" rx="2" fill="#3B6EF5"/><text class="ink" x="50" y="89" font-size="13.5" font-weight="700">경험</text><rect class="chip" x="146" y="72" width="99" height="24" rx="6"/><text class="chiptx" x="195.7" y="88" font-size="12" text-anchor="middle">Tailwind CSS</text><rect class="chip" x="253" y="72" width="128" height="24" rx="6"/><text class="chiptx" x="317.2" y="88" font-size="12" text-anchor="middle">styled-components</text><rect class="chip" x="389" y="72" width="47" height="24" rx="6"/><text class="chiptx" x="412.5" y="88" font-size="12" text-anchor="middle">Vite</text><rect class="chip" x="444" y="72" width="79" height="24" rx="6"/><text class="chiptx" x="483.7" y="88" font-size="12" text-anchor="middle">Socket.IO</text></g><g class="g" style="animation-delay:0.3s"><rect x="36" y="116" width="4" height="20" rx="2" fill="#12A27A"/><text class="ink" x="50" y="131" font-size="13.5" font-weight="700">백엔드</text><rect class="chip" x="146" y="114" width="47" height="24" rx="6"/><text class="chiptx" x="169.6" y="130" font-size="12" text-anchor="middle">Java</text><rect class="chip" x="201" y="114" width="91" height="24" rx="6"/><text class="chiptx" x="246.4" y="130" font-size="12" text-anchor="middle">Spring Boot</text><rect class="chip" x="300" y="114" width="43" height="24" rx="6"/><text class="chiptx" x="321.2" y="130" font-size="12" text-anchor="middle">JPA</text><rect class="chip" x="351" y="114" width="116" height="24" rx="6"/><text class="chiptx" x="409.0" y="130" font-size="12" text-anchor="middle">Spring Security</text><rect class="chip" x="475" y="114" width="57" height="24" rx="6"/><text class="chiptx" x="503.8" y="130" font-size="12" text-anchor="middle">MySQL</text></g><g class="g" style="animation-delay:0.44999999999999996s"><rect x="36" y="158" width="4" height="20" rx="2" fill="#E0900B"/><text class="ink" x="50" y="173" font-size="13.5" font-weight="700">인프라</text><rect class="chip" x="146" y="156" width="60" height="24" rx="6"/><text class="chiptx" x="176.0" y="172" font-size="12" text-anchor="middle">Docker</text><rect class="chip" x="214" y="156" width="94" height="24" rx="6"/><text class="chiptx" x="261.0" y="172" font-size="12" text-anchor="middle">AWS EC2 · S3</text><rect class="chip" x="316" y="156" width="111" height="24" rx="6"/><text class="chiptx" x="371.6" y="172" font-size="12" text-anchor="middle">GitHub Actions</text></g>
+</svg>
