@@ -27,7 +27,7 @@
   .t2 { animation-delay: 4s; }
   @keyframes swap { 0% {opacity:0; transform: translateY(6px);} 6% {opacity:1; transform: translateY(0);} 44% {opacity:1;} 50% {opacity:0;} 100% {opacity:0;} }
   .caret { animation: blink 1s steps(1) infinite; }
-  @keyframes blink { 50% { opacity: 0; } }
+  @keyframes blink { 50% { fill-opacity: 0; } }
   .layer { animation: float 5s ease-in-out infinite; }
   .l2 { animation-delay: .6s; } .l3 { animation-delay: 1.2s; }
   @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
@@ -38,8 +38,7 @@
 
 <rect class="bg" x="0.5" y="0.5" width="839" height="249" rx="18"/>
 <g class="in">
-  <text x="44" y="62" font-size="12" font-weight="700" letter-spacing="2.5" fill="#3B6EF5" class="mono">FRONTEND ENGINEER</text>
-  <rect class="caret" x="196" y="51" width="7" height="14" fill="#3B6EF5"/>
+  <text x="44" y="62" font-size="12" font-weight="700" letter-spacing="2.5" fill="#3B6EF5" class="mono">FRONTEND ENGINEER<tspan class="caret" dx="2">_</tspan></text>
   <text class="ink" x="42" y="120" font-size="48" font-weight="800">김주희</text>
 </g>
 <g transform="translate(44 160)">
