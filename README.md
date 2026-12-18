@@ -3,6 +3,7 @@
 <img src="./assets/header.svg" width="100%" alt="김주희 · Frontend Engineer"/>
 
 <br/>
+<br/>
 
 <a href="mailto:dev.joohee0916@gmail.com"><img src="https://img.shields.io/badge/Email-dev.joohee0916%40gmail.com-17171C?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://velog.io/@dev-joohee"><img src="https://img.shields.io/badge/Blog-velog-12A27A?style=for-the-badge&logo=velog&logoColor=white"/></a>
